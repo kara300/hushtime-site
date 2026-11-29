@@ -2,6 +2,8 @@
   "schemaVersion": 2,
   "id": "UUa_-xIrGlrv67BN_zhiglpA",
   "items": [
+    {"videoId": "10DSVv5MZI4", "title": "somewhere the noise can’t follow. /a playlist for quiet hours/", "addedAt": "2026-11-29T12:00:34Z"},
+    {"videoId": "bZ7ulfBtUB4", "title": "a softer rhythm of life. /a playlist for quiet hours/", "addedAt": "2026-11-28T12:00:04Z"},
     {"videoId": "rM7iwTw1mX8", "title": "somewhere childhood still blooms. /a playlist for quiet hours/", "addedAt": "2026-11-27T12:00:03Z"},
     {"videoId": "lp4E5sZL3Ug", "title": "a slice of an easy day. /a playlist for quiet hours/", "addedAt": "2026-11-26T12:00:20Z"},
     {"videoId": "XtA7ob-Y8tQ", "title": "a memory made in flowers. /a playlist for quiet hours/", "addedAt": "2026-11-25T12:00:15Z"},
@@ -199,8 +201,6 @@
     {"videoId": "8r6Emtn12Yw", "title": "let your fears fall like autumn leaves.../a relaxing mood playlist/", "addedAt": "2025-08-13T12:00:15Z"},
     {"videoId": "jLjDDcLz2ek", "title": "quiet fields make the mind lighter.../a relaxing mood playlist/", "addedAt": "2025-08-12T12:01:34Z"},
     {"videoId": "cYCifRNaqbU", "title": "you bloom best under quiet skies... /a relaxing mood playlist/", "addedAt": "2025-08-08T12:01:16Z"},
-    {"videoId": "2ybWLxRbQAE", "title": "When everything feels too much, look for the green.../a relaxing mood playlist", "addedAt": "2025-07-24T12:00:05Z"},
-    {"videoId": "-NZSSfkjI-M", "title": "The quieter you become, the closer peace gets.../a playlist for quiet hours/", "addedAt": "2025-07-15T12:00:00Z"},
-    {"videoId": "bnMNHjIh3oo", "title": "The more you slow down, the closer peace gets.../a playlist for quiet hours/", "addedAt": "2025-07-14T12:01:06Z"}
+    {"videoId": "2ybWLxRbQAE", "title": "When everything feels too much, look for the green.../a relaxing mood playlist", "addedAt": "2025-07-24T12:00:05Z"}
   ]
 }
