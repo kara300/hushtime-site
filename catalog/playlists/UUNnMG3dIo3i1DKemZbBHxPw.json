@@ -2,8 +2,9 @@
   "schemaVersion": 2,
   "id": "UUNnMG3dIo3i1DKemZbBHxPw",
   "items": [
+    {"videoId": "PEPjnidGHL8", "title": "너한테 사랑받는 사람은 어떤 기분일까", "addedAt": "2026-12-01T11:30:40Z"},
     {"videoId": "QUB-ZK2B_28", "title": "죽어가는 것들을 사랑하는 법", "addedAt": "2026-11-28T11:30:03Z"},
-    {"videoId": "GCBwlCw5oI4", "title": "네가 나한테만 이러는 거면 좋겠어", "addedAt": "2026-11-26T11:30:04Z"},
+    {"videoId": "GCBwlCw5oI4", "title": "네가 나한테만 다정했으면 좋겠다", "addedAt": "2026-11-26T11:30:04Z"},
     {"videoId": "JHSZEj6Dvz0", "title": "너한테만 들키고 싶은 마음이 있었어", "addedAt": "2026-11-23T11:30:24Z"},
     {"videoId": "Wq_TGoFdZPg", "title": "나까지 나를 버릴 수는 없었다", "addedAt": "2026-11-20T12:08:35Z"},
     {"videoId": "WRNzc84pTvE", "title": "끝나면 연락해, 어떻게 됐든", "addedAt": "2026-11-17T11:30:19Z"},
@@ -200,7 +201,6 @@
     {"videoId": "ILAk7zfE6qM", "title": "그대는 어찌, 다시 봄 앞에서 무너졌는가", "addedAt": "2025-02-11T08:02:33Z"},
     {"videoId": "05Z2IxgNTNw", "title": "그냥, 내가 죽었으면 했어", "addedAt": "2025-02-08T07:19:04Z"},
     {"videoId": "dxOWx6VZ67U", "title": "버리지 말라고 애원이라도 할 걸 그랬어", "addedAt": "2025-02-04T06:58:00Z"},
-    {"videoId": "RRYZKs89XSI", "title": "숲의 심장으로", "addedAt": "2025-02-02T08:04:39Z"},
-    {"videoId": "aTzhDtTwZPY", "title": "짝사랑을 포기하는 방법", "addedAt": "2025-01-31T08:30:06Z"}
+    {"videoId": "RRYZKs89XSI", "title": "숲의 심장으로", "addedAt": "2025-02-02T08:04:39Z"}
   ]
 }
