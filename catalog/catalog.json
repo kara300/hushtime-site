@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T14:27:45Z",
+  "generatedAt": "2026-12-05T14:42:15Z",
   "playlists": [
-    {"id": "PLBtmtYs1qJY4", "title": "#M#ASMR#01#ASMR", "thumbnailUrl": "https://i.ytimg.com/vi/TLDHut-Ytjg/mqdefault.jpg", "createdAt": "2026-07-25T08:28:06Z", "channelTitle": "Nature Soundscapes", "itemCount": 178, "latestAddedAt": "2026-12-05T14:27:38Z"},
-    {"id": "PLYNLBV3uoCZw", "title": "#M#CALM#01#CALM", "thumbnailUrl": "https://i.ytimg.com/vi/aZkmoPWOZmU/mqdefault.jpg", "createdAt": "2026-07-25T08:31:59Z", "channelTitle": "Haruka -悠-", "itemCount": 193, "latestAddedAt": "2026-12-05T14:27:45Z"},
+    {"id": "PLBtmtYs1qJY4", "title": "#M#ASMR#01#ASMR", "thumbnailUrl": "https://i.ytimg.com/vi/1iaJOnvIP6w/mqdefault.jpg", "createdAt": "2026-07-25T08:28:06Z", "channelTitle": "🌧️ 시골비멍(RainyVillage)", "itemCount": 178, "latestAddedAt": "2026-12-05T14:31:35Z"},
+    {"id": "PLYNLBV3uoCZw", "title": "#M#CALM#01#CALM", "thumbnailUrl": "https://i.ytimg.com/vi/rkTgUAPeT2M/mqdefault.jpg", "createdAt": "2026-07-25T08:31:59Z", "channelTitle": "Haruka -悠-", "itemCount": 193, "latestAddedAt": "2026-12-05T14:27:45Z"},
     {"id": "PLpoQ9rdNIMPZDlE5uoNTCcKH4QI_bkg4g", "title": "#T#ASMR#fire#ASMR -  모닥불, 장작타는 소리", "thumbnailUrl": "https://i.ytimg.com/vi/IJCWC6JSTUA/mqdefault.jpg", "createdAt": "2019-02-18T17:03:01Z", "channelTitle": "Slow TV", "itemCount": 6, "latestAddedAt": "2022-02-08T16:43:35Z", "group": "fire"},
     {"id": "UUqbIEbn-LkpbJMj2Wr5Yzjg", "title": "#T#ASMR#fire#COZINESS AMBIENT", "thumbnailUrl": "https://i.ytimg.com/vi/1lMzJKkonb0/mqdefault.jpg", "createdAt": "2026-05-20T18:36:05Z", "channelTitle": "COZINESS AMBIENT", "itemCount": 59, "latestAddedAt": "2026-12-02T14:15:26Z", "group": "fire"},
     {"id": "UUl8yIY2U57aVR1p5QmBMrdw", "title": "#T#ASMR#fire#Campfire Ambience", "thumbnailUrl": "https://i.ytimg.com/vi/aNTGYhIgArc/mqdefault.jpg", "createdAt": "2023-01-05T13:48:50Z", "channelTitle": "Campfire Ambience", "itemCount": 43, "latestAddedAt": "2026-12-03T17:00:38Z", "group": "fire"},
