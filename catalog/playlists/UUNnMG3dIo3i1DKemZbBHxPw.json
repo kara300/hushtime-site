@@ -2,6 +2,7 @@
   "schemaVersion": 2,
   "id": "UUNnMG3dIo3i1DKemZbBHxPw",
   "items": [
+    {"videoId": "CRA3BEyXghY", "title": "우리는 서로의 가장 나쁜 시절에 만났다", "addedAt": "2026-12-04T11:30:23Z"},
     {"videoId": "PEPjnidGHL8", "title": "너한테 사랑받는 사람은 어떤 기분일까", "addedAt": "2026-12-01T11:30:40Z"},
     {"videoId": "QUB-ZK2B_28", "title": "죽어가는 것들을 사랑하는 법", "addedAt": "2026-11-28T11:30:03Z"},
     {"videoId": "GCBwlCw5oI4", "title": "네가 나한테만 다정했으면 좋겠다", "addedAt": "2026-11-26T11:30:04Z"},
@@ -200,7 +201,6 @@
     {"videoId": "OAf9qfL2M2o", "title": "안녕을 건넨 순간, 나는 이미 다른 별에 있었다", "addedAt": "2025-02-13T07:37:47Z"},
     {"videoId": "ILAk7zfE6qM", "title": "그대는 어찌, 다시 봄 앞에서 무너졌는가", "addedAt": "2025-02-11T08:02:33Z"},
     {"videoId": "05Z2IxgNTNw", "title": "그냥, 내가 죽었으면 했어", "addedAt": "2025-02-08T07:19:04Z"},
-    {"videoId": "dxOWx6VZ67U", "title": "버리지 말라고 애원이라도 할 걸 그랬어", "addedAt": "2025-02-04T06:58:00Z"},
-    {"videoId": "RRYZKs89XSI", "title": "숲의 심장으로", "addedAt": "2025-02-02T08:04:39Z"}
+    {"videoId": "dxOWx6VZ67U", "title": "버리지 말라고 애원이라도 할 걸 그랬어", "addedAt": "2025-02-04T06:58:00Z"}
   ]
 }

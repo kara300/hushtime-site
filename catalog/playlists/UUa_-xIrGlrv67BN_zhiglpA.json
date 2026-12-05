@@ -2,6 +2,8 @@
   "schemaVersion": 2,
   "id": "UUa_-xIrGlrv67BN_zhiglpA",
   "items": [
+    {"videoId": "e-P2AcbHRfs", "title": "a window full of green. / a playlist for quiet hours/", "addedAt": "2026-12-05T12:00:15Z"},
+    {"videoId": "waJT48IWF8s", "title": "breathing in a gentler day. / a playlist for quiet hours/", "addedAt": "2026-12-04T12:00:30Z"},
     {"videoId": "ihXOUTCOpPU", "title": "a little summer between us. / a playlist for quiet hours/", "addedAt": "2026-12-03T12:16:18Z"},
     {"videoId": "NDbDsjSb36o", "title": "the afternoon forgot to hurry. / a playlist for quiet hours/", "addedAt": "2026-12-02T12:00:09Z"},
     {"videoId": "SPzA11twYts", "title": "a slow life with cats and tea...  / a playlist for quiet hours/", "addedAt": "2026-12-01T12:00:10Z"},
@@ -199,8 +201,6 @@
     {"videoId": "jLjDDcLz2ek", "title": "quiet fields make the mind lighter.../a relaxing mood playlist/", "addedAt": "2025-08-12T12:01:34Z"},
     {"videoId": "cYCifRNaqbU", "title": "you bloom best under quiet skies... /a relaxing mood playlist/", "addedAt": "2025-08-08T12:01:16Z"},
     {"videoId": "2ybWLxRbQAE", "title": "When everything feels too much, look for the green.../a relaxing mood playlist", "addedAt": "2025-07-24T12:00:05Z"},
-    {"videoId": "-NZSSfkjI-M", "title": "The quieter you become, the closer peace gets.../a playlist for quiet hours/", "addedAt": "2025-07-15T12:00:00Z"},
-    {"videoId": "bnMNHjIh3oo", "title": "The more you slow down, the closer peace gets.../a playlist for quiet hours/", "addedAt": "2025-07-14T12:01:06Z"},
-    {"videoId": "eXzXJ6TX8wE", "title": "In green quiet, breathe deep, feel safe.../a playlist for quiet hours/", "addedAt": "2025-07-13T12:01:00Z"}
+    {"videoId": "-NZSSfkjI-M", "title": "The quieter you become, the closer peace gets.../a playlist for quiet hours/", "addedAt": "2025-07-15T12:00:00Z"}
   ]
 }
