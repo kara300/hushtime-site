@@ -2,6 +2,7 @@
   "schemaVersion": 2,
   "id": "UUKxknVfRWj3YKZuE_qiWZ4Q",
   "items": [
+    {"videoId": "5U4qRMxwcWc", "title": "[playlist] 서울의 밤 그리고 수민의 노래들 (SUMIN Playlist)", "addedAt": "2026-12-06T13:35:12Z"},
     {"videoId": "6QnoXDevdUY", "title": "겨울_진짜_최최최종.playlist (Classic R&B Playlist)", "addedAt": "2026-11-29T13:50:53Z"},
     {"videoId": "yJ3ja8WvhVo", "title": "[playlist] 추운 겨울, 보일러 대신 커피 한 잔과 음악이면 돼", "addedAt": "2026-11-23T03:00:02Z"},
     {"videoId": "DnnRkBj73qw", "title": "[playlist] 불확실한 날들에 대하여 l Rex Orange County & Daniel Caesar", "addedAt": "2026-11-08T13:35:01Z"},
@@ -200,7 +201,6 @@
     {"videoId": "DZcvXLbeX58", "title": "[playlist] 도시의 불빛이 음악이라면", "addedAt": "2022-07-24T13:00:12Z"},
     {"videoId": "e-Ye8ei8YU8", "title": "[playlist] 그 해 여름, 석양이 지던 해안도로에서", "addedAt": "2022-07-17T14:21:38Z"},
     {"videoId": "LDwZfl_ngBw", "title": "[playlist] 빗 속에서 춤을 (Dancing in the rain)", "addedAt": "2022-07-10T14:00:13Z"},
-    {"videoId": "Iykgq_OepOg", "title": "[playlist] Syd의 음악이 흘러나오던 어느 플라워 카페에서", "addedAt": "2022-07-03T13:00:10Z"},
-    {"videoId": "ORmXD1HcCO8", "title": "[playlist] 한 여름밤의 하이볼, 그리고 우리", "addedAt": "2022-06-26T13:00:11Z"}
+    {"videoId": "Iykgq_OepOg", "title": "[playlist] Syd의 음악이 흘러나오던 어느 플라워 카페에서", "addedAt": "2022-07-03T13:00:10Z"}
   ]
 }
