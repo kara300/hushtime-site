@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T18:28:48Z",
+  "generatedAt": "2026-12-26T08:00:38Z",
   "playlists": [
-    {"id": "PLBtmtYs1qJY4", "title": "#M#ASMR#01#ASMR", "thumbnailUrl": "https://i.ytimg.com/vi/9J_zyPPNIhg/mqdefault.jpg", "createdAt": "2026-07-25T08:28:06Z", "channelTitle": "Cozy Safe Places", "itemCount": 281, "latestAddedAt": "2026-12-25T00:56:05Z"},
+    {"id": "PLBtmtYs1qJY4", "title": "#M#ASMR#01#ASMR", "thumbnailUrl": "https://i.ytimg.com/vi/9J_zyPPNIhg/mqdefault.jpg", "createdAt": "2026-07-25T08:28:06Z", "channelTitle": "Cozy Safe Places", "itemCount": 277, "latestAddedAt": "2026-12-25T00:56:05Z"},
     {"id": "PLYNLBV3uoCZw", "title": "#M#CALM#01#CALM", "thumbnailUrl": "https://i.ytimg.com/vi/SYDtClWfEJk/mqdefault.jpg", "createdAt": "2026-07-25T08:31:59Z", "channelTitle": "ThatLofi-tw", "itemCount": 298, "latestAddedAt": "2026-12-25T00:56:11Z"},
     {"id": "PLpoQ9rdNIMPZDlE5uoNTCcKH4QI_bkg4g", "title": "#T#ASMR#fire#ASMR -  모닥불, 장작타는 소리", "thumbnailUrl": "https://i.ytimg.com/vi/IJCWC6JSTUA/mqdefault.jpg", "createdAt": "2019-02-18T17:03:01Z", "channelTitle": "Slow TV", "itemCount": 6, "latestAddedAt": "2022-02-08T16:43:35Z", "group": "fire"},
     {"id": "UUqbIEbn-LkpbJMj2Wr5Yzjg", "title": "#T#ASMR#fire#COZINESS AMBIENT", "thumbnailUrl": "https://i.ytimg.com/vi/sz2CRWMnJh4/mqdefault.jpg", "createdAt": "2026-05-20T18:36:05Z", "channelTitle": "COZINESS AMBIENT", "itemCount": 66, "latestAddedAt": "2026-12-23T14:15:12Z", "group": "fire"},
@@ -145,7 +145,7 @@
     {"id": "PLUpj4AJH9bc6vNWzkT-hEBa-jePritp8p", "title": "#T#ASMR#mix#마법학교 기숙사 ASMR 시리즈 | Hogwarts Dormitory ASMR Series", "thumbnailUrl": "https://i.ytimg.com/vi/4VnQQa7MoKg/mqdefault.jpg", "createdAt": "2025-09-24T06:36:29Z", "channelTitle": "Ray ASMR", "itemCount": 5, "latestAddedAt": "2025-12-19T15:18:55Z", "group": "mix"},
     {"id": "UUTXUVEY6MVl5a8mHwRAHUuA", "title": "#T#ASMR#mix#뭔소리야", "thumbnailUrl": "https://i.ytimg.com/vi/8C7E6aAKTZ8/mqdefault.jpg", "createdAt": "2026-04-03T12:24:34Z", "channelTitle": "뭔소리야", "itemCount": 15, "latestAddedAt": "2026-11-30T19:57:02Z", "group": "mix"},
     {"id": "UUN5yq8IDpl9TkNznb_aH8BQ", "title": "#T#ASMR#mix#소르르룸 Soruru Room", "thumbnailUrl": "https://i.ytimg.com/vi/NRe7if4xWR4/mqdefault.jpg", "createdAt": "2026-10-13T07:39:49Z", "channelTitle": "소르르룸 Soruru Room", "itemCount": 7, "latestAddedAt": "2026-12-23T10:45:18Z", "group": "mix"},
-    {"id": "PLjRLzk24ibAK_y2kFwz2sdttmbSnxpIge", "title": "#T#ASMR#mix#수면 · 휴식 🌙 Sleep & Relax ASMR", "thumbnailUrl": "https://i.ytimg.com/vi/08f385IUHcc/mqdefault.jpg", "createdAt": "2024-02-02T15:01:35Z", "channelTitle": "코코블럭 cocoblock", "itemCount": 83, "latestAddedAt": "2026-12-19T15:01:57Z", "group": "mix"},
+    {"id": "PLjRLzk24ibAK_y2kFwz2sdttmbSnxpIge", "title": "#T#ASMR#mix#수면 · 휴식 🌙 Sleep & Relax ASMR", "thumbnailUrl": "https://i.ytimg.com/vi/08f385IUHcc/mqdefault.jpg", "createdAt": "2024-02-02T15:01:35Z", "channelTitle": "코코블럭 cocoblock", "itemCount": 55, "latestAddedAt": "2026-12-04T18:05:33Z", "group": "mix"},
     {"id": "UUVfJ0ohTsLIbEMJ8IximJ8w", "title": "#T#ASMR#mix#적토마뒷자리", "thumbnailUrl": "https://i.ytimg.com/vi/6NznepGAyus/mqdefault.jpg", "createdAt": "2014-10-03T14:40:50Z", "channelTitle": "적토마뒷자리", "itemCount": 97, "latestAddedAt": "2026-12-24T18:00:45Z", "group": "mix"},
     {"id": "PLjRLzk24ibAIrp0LXq_v6p5q9dgIHpcI1", "title": "#T#ASMR#mix#줌스터디 ASMR 🎧 Zoom Study", "thumbnailUrl": "https://i.ytimg.com/vi/4GMifEWBTH4/mqdefault.jpg", "createdAt": "2026-06-08T08:24:39Z", "channelTitle": "코코블럭 cocoblock", "itemCount": 17, "latestAddedAt": "2026-12-09T11:25:25Z", "group": "mix"},
     {"id": "UUkGr7BCJ8plP-Jhy4kSfP8w", "title": "#T#ASMR#mix#캠핑한끼CampingHankki", "thumbnailUrl": "https://i.ytimg.com/vi/16JFCHU9eDU/mqdefault.jpg", "createdAt": "2013-12-17T03:38:07Z", "channelTitle": "캠핑한끼CampingHankki", "itemCount": 390, "latestAddedAt": "2026-12-23T13:00:35Z", "group": "mix"},
