@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T07:18:01Z",
+  "generatedAt": "2027-01-01T07:49:04Z",
   "playlists": [
     {"id": "PLBtmtYs1qJY4", "title": "#M#ASMR#01#ASMR", "thumbnailUrl": "https://i.ytimg.com/vi/9J_zyPPNIhg/mqdefault.jpg", "createdAt": "2026-07-25T08:28:06Z", "channelTitle": "Cozy Safe Places", "itemCount": 317, "latestAddedAt": "2026-12-31T16:35:26Z"},
     {"id": "PLYNLBV3uoCZw", "title": "#M#CALM#01#CALM", "thumbnailUrl": "https://i.ytimg.com/vi/SYDtClWfEJk/mqdefault.jpg", "createdAt": "2026-07-25T08:31:59Z", "channelTitle": "ThatLofi-tw", "itemCount": 336, "latestAddedAt": "2026-12-31T16:37:13Z"},
@@ -573,7 +573,6 @@
     {"id": "UUWr9Qwcs59yV4ZS6AiPCb1A", "title": "#T#CALM#jazz#Happiko", "thumbnailUrl": "https://i.ytimg.com/vi/EdURkPoocgY/mqdefault.jpg", "createdAt": "2014-05-28T14:03:32Z", "channelTitle": "Happiko", "itemCount": 18, "latestAddedAt": "2026-12-29T11:06:18Z", "group": "jazz"},
     {"id": "UURXXqbrQw0RS_y0TenWDJ6Q", "title": "#T#CALM#jazz#Hearthophone", "thumbnailUrl": "https://i.ytimg.com/vi/OcJz-WXeiPM/mqdefault.jpg", "createdAt": "2026-12-01T05:55:34Z", "channelTitle": "Hearthophone", "itemCount": 19, "latestAddedAt": "2026-12-31T07:46:36Z", "group": "jazz"},
     {"id": "UU9TR4XAOMtHLO5c69y4o0jw", "title": "#T#CALM#jazz#Hickive", "thumbnailUrl": "https://i.ytimg.com/vi/BXIjgVFqsDc/mqdefault.jpg", "createdAt": "2026-08-09T15:39:23Z", "channelTitle": "Hickive", "itemCount": 91, "latestAddedAt": "2026-12-30T22:15:37Z", "group": "jazz"},
-    {"id": "UUYOp2Qrv5Pu_sCJfxcoLVgg", "title": "#T#CALM#jazz#Holidaze Videos", "thumbnailUrl": "https://i.ytimg.com/vi/84XMKgCzWlE/mqdefault.jpg", "createdAt": "2025-10-02T16:36:22Z", "channelTitle": "Holidaze Videos", "itemCount": 284, "latestAddedAt": "2026-12-31T15:30:36Z", "group": "jazz"},
     {"id": "UUv5JH6n0vBnWTl_ieASOT-w", "title": "#T#CALM#jazz#Hush Chords", "thumbnailUrl": "https://i.ytimg.com/vi/AYDyJhnhFSc/mqdefault.jpg", "createdAt": "2025-12-29T07:17:49Z", "channelTitle": "Hush Chords", "itemCount": 245, "latestAddedAt": "2026-12-30T22:00:15Z", "group": "jazz"},
     {"id": "UU-dy_RFNcImM6yUjd-yC1Bw", "title": "#T#CALM#jazz#JBB Groove Mood", "thumbnailUrl": "https://i.ytimg.com/vi/jkwBE7ueIzo/mqdefault.jpg", "createdAt": "2025-12-28T08:51:50Z", "channelTitle": "JBB Groove Mood", "itemCount": 100, "latestAddedAt": "2026-12-30T22:00:23Z", "group": "jazz"},
     {"id": "UUBng8xMR1x9NxfCc2avmccw", "title": "#T#CALM#jazz#JazzEight", "thumbnailUrl": "https://i.ytimg.com/vi/A_kgsG-b-7k/mqdefault.jpg", "createdAt": "2025-12-27T01:07:06Z", "channelTitle": "JazzEight", "itemCount": 142, "latestAddedAt": "2026-12-30T10:30:19Z", "group": "jazz"},
